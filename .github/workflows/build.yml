@@ -34,7 +34,7 @@ jobs:
         run: |
           mkdir -p extracted
           unzip -q AdvancedMovement-NeoForge-1.21.1-source.zip -d extracted
-          BUILD_FILE="$(find extracted -type f \\( -name build.gradle -o -name build.gradle.kts \\) -print -quit)"
+          BUILD_FILE="$(find extracted -type f \( -name build.gradle -o -name build.gradle.kts \) -print -quit)"
           if [ -z "$BUILD_FILE" ]; then
             echo "No Gradle build file found in the source archive."
             exit 1
